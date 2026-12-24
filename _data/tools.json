@@ -176,6 +176,14 @@
     "url": "https://strangetool.com/bg/"
   },
   {
+    "name": "PicCalc",
+    "url": "https://piccalc.com/",
+    "description": "Free image tools that run in your browser to convert formats, resize, compress and create ICO files locally without uploading your photos.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
