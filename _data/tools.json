@@ -56,6 +56,14 @@
     "featured": false
   },
   {
+    "name": "Doviren",
+    "url": "https://hub.piccalc.com/",
+    "description": "Free browser tools for IP and DNS lookup, WebRTC checks, calculators, converters and generators, with input processed locally and no sign-up required.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
